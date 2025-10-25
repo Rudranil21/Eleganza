@@ -1,0 +1,150 @@
+.cartitems {
+  margin: 100px 170px;
+}
+
+.cartitems hr {
+  height: 3px;
+  background: #d4d4d4;
+  border: 0;
+}
+
+.cartitems-format-main {
+  display: grid;
+  grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr 1fr;
+  align-items: center;
+  gap: 75px;
+  padding: 20px 0px;
+  color: #464646;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.cartitems-format {
+  display: grid;
+  grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr 1fr;
+  align-items: center;
+  gap: 75px;
+  padding: 20px 0px;
+  color: #2e2d2d;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.carticon-product-icon{
+    height: 115px;
+}
+
+.cartitems-remove-icon{
+    height: 22px;
+    width: 22px;
+    margin: 0px 40px;
+    cursor: pointer;
+}
+
+.cartitems-quantity{
+    width: 64px;
+    height: 50px;
+    border: 2px solid #e1e1e1;
+    border-radius: 15px;
+    font-size: 16px;
+    background: #f3f0f0;
+}
+
+.cartitems-down{
+    display: flex;
+    margin: 100px 0px;
+}
+
+.cartitems-total{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-right: 200px;
+    gap: 40px;
+    margin-bottom: 15px;
+}
+
+.cartitems-total-item{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0px;
+}
+
+.cartitems-total-items p{
+    margin-bottom: 15px;
+}
+
+.cartitems-total button{
+    width: 260px;
+    height: 58px;
+    outline: none;
+    border: none;
+    border-radius: 75px;
+    background: #0E2058;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    transition: all 0.3s ease-in-out;
+}
+
+.cartitems-total button:hover{
+    background: #0d1b3d;
+}
+
+.cartitems-promocode{
+    flex:1;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 20px;
+}
+
+.cartitems-promocode p{
+    color: #3a3a3a;
+    margin-bottom: 25px;
+    margin-left: 10px;
+}
+
+.cartitems-promobox{
+    width: 505px;
+    margin-top: 15px;
+    padding-left: 20px;
+    height: 60px;
+    background: #dedede;
+    border-radius: 35px;
+    color: #383838;
+    border: 1px solid rgb(172, 172, 172);
+    margin-bottom: 50px;
+}
+
+.cartitems-promobox input{
+    border: none;
+    margin-bottom: 15px;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    width: 330px;
+    height: 50px;
+}
+
+.cartitems-promobox button{
+    width: 175px;
+    height: 55px;
+    font-size: 16px;
+    background: #000;
+    color: white;
+    cursor: pointer;
+    margin-left: -3px;
+    transition: all 0.3s ease-in-out; 
+    font-weight: 500;
+}
+
+.cartitems-promobox button:hover {
+    background: #e3ca3c; 
+    color: #000; 
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.6), 
+                0 0 20px rgba(255, 165, 0, 0.3); 
+    font-weight: 600; 
+}

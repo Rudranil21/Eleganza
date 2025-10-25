@@ -1,0 +1,65 @@
+.newsletter{
+    width: 65%;
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    padding: 0 140px;
+    margin-bottom: 150px;
+    background: linear-gradient(180 deg, #fde1ff 0%, #e1ffea22 60%);
+    gap: 30px;
+}
+
+.newsletter h1{
+    color: #1a191a;
+    font-size: 55px;
+    font-weight: 600;
+}
+
+.newsletter p{
+    color: #1a191a;
+    font-size: 20px;
+}
+
+.newsletter div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    width: 730px;
+    height: 70px;
+    border-radius: 80px;
+    border: 1px solid #9d9999;
+}
+
+.newsletter input{
+    width: 500px;
+    margin-left: 30px;
+    border: none;
+    outline: none;
+    color: #1b1919;
+    font-family: Poppins;
+    font-size: 16px;
+}
+
+.newsletter div button{
+    width: 210px;
+    height: 70px;
+    border-radius: 80px;
+    background: #100f0f;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.4); 
+    transition: box-shadow 0.4s ease-in-out, background 0.4s ease-in-out;
+}
+
+.newsletter div button:hover {
+    box-shadow: 0 0 10px #FFD700,
+                0 0 25px #FFA500;
+    background: #1e1e1e;
+    font-weight: 500;
+    color: #FFD700;
+}

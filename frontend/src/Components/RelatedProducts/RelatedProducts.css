@@ -1,0 +1,27 @@
+.relatedproducts{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    height: 90vh;
+}
+
+.relatedproducts h1{
+    color: rgb(40, 39, 39);
+    font-size: 50px;
+    font-weight: 600;
+}
+
+.relatedproducts hr{
+    width: 200px;
+    height: 6px;
+    border-radius: 15px;
+    background: #6c6b6b;
+    margin-bottom: 45px;
+}
+
+.relatedproducts-item{
+    mask-type: 50px;
+    display: flex;
+    gap: 30px;
+}

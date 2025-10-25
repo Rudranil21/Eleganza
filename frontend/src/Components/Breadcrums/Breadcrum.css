@@ -1,0 +1,12 @@
+.breadcrum {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #3f3f3f;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 60px 170px;
+  margin-top: 19px;
+  margin-bottom: 35px;
+  text-transform: lowercase;
+}
